@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: BebasNeue;
+  src: url("./assets/fonts/BebasNeue.otf");
+}
+
+@theme{
+  --font-netflix:BebasNeue;
+}
